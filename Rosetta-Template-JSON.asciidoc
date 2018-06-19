@@ -1,6 +1,7 @@
 Example Rosetta Template JSON
 
-`{
+```
+{
 	cfType: String,
 	platform: String,
 	community: String,
@@ -82,5 +83,4 @@ Example Rosetta Template JSON
 	rosettaVersion: String,
 	message: "have a nice data"
 }
-
-`
+```
