@@ -1,0 +1,18 @@
+### Profile item information
+
+* displayName (optional)
+    * Used for wizard display purposes
+    * Can use the attributeName if not provided
+* attributeName (required)
+    * attribute name used in the netCDF file
+* description (optional)
+    * Used for wizard display help tool tips
+* metadataType (optional)
+    * Used to categorize item in wizard display
+* complianceLevel (optional): required, recommended, additional
+    * If this data is missing, this item will default to 'additional'
+
+
+### Known metadata profiles
+* OIIP
+* Custom (should rename to CF)
