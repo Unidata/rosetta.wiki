@@ -11,3 +11,5 @@ Welcome to the rosetta wiki!
 ### Batch Processing
 * [Scenarios](https://github.com/Unidata/rosetta/wiki/Rosetta-Batch-Processing-Scenarios)
 
+### Meeting Notes
+* [June 19, 2018](https://github.com/Unidata/rosetta/wiki/June-19,-2018-Meeting)
