@@ -1,7 +1,5 @@
 ### Rosetta Hack-a-thon Meeting
 
-#### June, 19, 2018
-
 #### TODO Priorities
 1. Rosetta Home startup/bootstrap (Jen)
     1.  Full metadata profiles (Sean)
