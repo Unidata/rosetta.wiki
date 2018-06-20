@@ -1,16 +1,14 @@
-### Rosetta Batch Processing Scenarios
-
-#### Scenario 1: conversion of known file types
+## Scenario 1: conversion of known file types
 Zip file containing: 
 * 1..* known format data files
 * 1 template file
 
-#### Scenario 2: conversion of custom file types
+## Scenario 2: conversion of custom file types
 Zip file containing: 
 * 1..* custom data files
 * 1 template file
 
-#### Scenario 3: metadata modification
+## Scenario 3: metadata modification
 Zip file containing: 
 * 1..* custom or known data files
 * 1 template file
@@ -23,7 +21,7 @@ Each data file has one corresponding metadata file, which:
 * contains attribute:value pairs 
 * has the naming convention <data file name>.metadata
 
-#### Additional Notes
+## Additional Notes
 * Batch processing is currently done via RESTful API
 * TODO: add an HTML interface for uploading files
 * TODO: add button to toggle back and forth between wizard and batch processing interfaces
