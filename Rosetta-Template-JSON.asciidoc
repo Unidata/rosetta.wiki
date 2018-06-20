@@ -42,12 +42,8 @@ Example Rosetta Template JSON
 					value: String,
 					type: DataType
 				}
-			]
-		},
-		VariableInfo {
-			columnId: int,
-			name: String,
-			rosettaControlMetadata [
+			],
+                        variableMetadata [
 				Attribute: {
 					name: String,
 					value: String,
@@ -64,6 +60,46 @@ Example Rosetta Template JSON
 			columnId: int,
 			name: String,
 			rosettaControlMetadata [
+				Attribute: {
+					name: String,
+					value: String,
+					type: DataType
+				},
+				Attribute: {
+					name: String,
+					value: String,
+					type: DataType
+				}
+			],
+                        variableMetadata [
+				Attribute: {
+					name: String,
+					value: String,
+					type: DataType
+				},
+				Attribute: {
+					name: String,
+					value: String,
+					type: DataType
+				}
+			]
+		},
+		VariableInfo {
+			columnId: int,
+			name: String,
+			rosettaControlMetadata [
+				Attribute: {
+					name: String,
+					value: String,
+					type: DataType
+				},
+				Attribute: {
+					name: String,
+					value: String,
+					type: DataType
+				}
+			],
+                        variableMetadata [
 				Attribute: {
 					name: String,
 					value: String,
