@@ -64,6 +64,7 @@ public class VariableInfo {
     private List&lt;Attribute&gt; rosettaControlMetadata;
     private List&lt;Attribute&gt; variableMetadata;
 
+   ...
 }
 </pre>
 
@@ -86,7 +87,7 @@ public class VariableInfo {
  <tr>
   <td> rosettaControlMetadata </td>
   <td> List&lt;Attribute&gt;  </td>
-  <td> The following data item will be contained in an <a href="https://github.com/Unidata/thredds/blob/636f4951047badcf8500b6a27cb45c4df36d405f/cdm/src/main/java/ucar/nc2/Attribute.java">Attribute</a> object:
+  <td> The following data items will be contained in <a href="https://github.com/Unidata/thredds/blob/636f4951047badcf8500b6a27cb45c4df36d405f/cdm/src/main/java/ucar/nc2/Attribute.java">Attribute</a> objects:
 
 * type: String (int, float, String)
 * coordinateVariable: boolean
@@ -104,7 +105,7 @@ public class VariableInfo {
  </tr>
 </table>
        
-<a name="var">*</a> Variable metadata: base set + extra from [given metadata profile](https://github.com/Unidata/rosetta/wiki/Metadata-Profile) (currently CF by default)
+<a name="var">*</a> Variable metadata: [base set](https://github.com/Unidata/rosetta/wiki/Base-Set-Variable-Metadata) + extra from [given metadata profile](https://github.com/Unidata/rosetta/wiki/Metadata-Profile) (currently CF by default)
 
 
   
