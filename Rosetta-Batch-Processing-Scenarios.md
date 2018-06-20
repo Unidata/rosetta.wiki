@@ -25,3 +25,4 @@ Each data file has one corresponding metadata file, which:
 * Batch processing is currently done via RESTful API
 * TODO: add an HTML interface for uploading files
 * TODO: add button to toggle back and forth between wizard and batch processing interfaces
+* Thought: A potential problem could be someone uploading a template/data file to a different rosetta server that doesn't contain the platform, community, etc., as the server that created the original template.  Need to address this.
