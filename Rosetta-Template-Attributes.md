@@ -37,7 +37,7 @@ Information contained in the Rosetta template.
   <td> <i>variable information</i> </td>
   <td>  List&lt;VariableInfo&gt; </td>
   <td> 
-     See VariableInfo object information below.
+     See <a href="https://github.com/Unidata/rosetta/wiki/Rosetta-Template-Attributes#variableinfo-object-information">VariableInfo</a> object information below.
   </td>
  </tr>
  <tr>
