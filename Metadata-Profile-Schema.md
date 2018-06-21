@@ -12,7 +12,7 @@
 * metadataGroup (optional)
     * Used to categorize item in wizard display
 * complianceLevel (optional): required, recommended, additional
-    * If this data is missing, this item will default to 'additional'
+    * If this attribute is missing, this metadata item will default to 'additional'
 
 
 ### Known metadata profiles
