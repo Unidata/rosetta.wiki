@@ -8,6 +8,8 @@
 * description (optional)
     * Used for wizard display help tool tips
 * metadataType (optional)
+    * Data type (float, int, string, etc.) of the metadata value.
+* metadataGroup (optional)
     * Used to categorize item in wizard display
 * complianceLevel (optional): required, recommended, additional
     * If this data is missing, this item will default to 'additional'
