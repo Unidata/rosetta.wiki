@@ -18,3 +18,5 @@
 ### Known metadata profiles
 * OIIP
 * CF
+* ACDD
+* NCEI
