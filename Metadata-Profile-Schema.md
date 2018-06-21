@@ -17,4 +17,4 @@
 
 ### Known metadata profiles
 * OIIP
-* Custom (should rename to CF)
+* CF
