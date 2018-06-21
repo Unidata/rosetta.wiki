@@ -1,22 +1,40 @@
-### Profile item information
+### Metadata Profile Item Specification
 
-* displayName (optional)
-    * Used for wizard display purposes
-    * Can use the attributeName if not provided
-* attributeName (required)
-    * attribute name used in the netCDF file
-* description (optional)
-    * Used for wizard display help tool tips, translates into (metadata) Group name within the netCDF-4 file.
-* metadataType (optional)
-    * Data type (float, int, string, etc.) of the metadata value.
-* metadataGroup (optional)
-    * Used to categorize item in wizard display
-* complianceLevel (optional): required, recommended, additional
-    * If this attribute is missing, this metadata item will default to 'additional'
+A metadata profile describes the kinds of metadata used by a given community. Each metadata profile contains a series of metadata items. While metadata attributes are most generally in the form of key:value pairs (e.g. `title=Lake Thunderbird Micronet Turbulence Characteristics`), a `metadataItem` describe the properties of each `key`. For example, the metadata attribute `title` is "recommended" to be used for those following the CF standard, it should have a data type of string, and it is described as "A succinct description of what is in the dataset."   
 
+In Rosetta, the interpretation of these profiles is limited to file level metadata, and are stored in the translated netCDF file output by Rosetta as either global metadata in netCDF-3, or root level metadata or group level metadata (metadata only groups) in netCDF-4. In the case of netCDF-4 output from Rosetta, metadata are stored in the root level by default (`metadataGroup=root`). If the metadata profile specifies a `metadataGroup` attribute for a metadata item, that metadata item will be stored in a metadata-only group with the name given by the value of the `metadataGroup` attribute.
 
-### Known metadata profiles
+| Metadata Item Attribute  | Required by front-end | Default value         | Description |
+| ------------------------ | --------------------- |---------------------- |------------ |
+| `metadataProfileName`    | Required              | n/a                   | Human friendly name of the metadata profile |
+| `metadataProfileVersion  | Required              | n/a                   | Version of the metadata profile being documented |
+| `attributeName`          | Required              | n/a                   | Name of the metadata attribute |
+| `displayName`            | Optional              | `attributeName` value | Human friendly name use in the front end |
+| `description`            | Optional              | empty string          | Used for wizard display help tool tips | 
+| `metadataGroup`          | Optional              | root                  | translates into the (metadata) Group name within the produced netCDF-4 file |
+| `metadataType`           | Optional              | str                   | Data type of the metadata attribute value. **\*** |
+| `requirementLevel`       | Optional              | additional | Requirement level of the metadata item (required, recommended, additional) |
+
+In all cases, the value associated with each metadata item attribute in the table above is interpreted to be of type `string`.
+
+### Metadata profiles to be supported in Rosetta
 * OIIP
 * CF
 * ACDD
 * NCEI
+
+**\*** `metadataType` must be one of the following:
+
+* `BOOLEAN` 
+* `BYTE`
+* `CHAR` 
+* `DOUBLE` 
+* `FLOAT` 
+* `INT` 
+* `LONG` 
+* `SHORT` 
+* `STRING` 
+* `UBYTE`
+* `UINT` 
+* `ULONG` 
+* `USHORT`
