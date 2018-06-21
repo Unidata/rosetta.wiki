@@ -6,7 +6,7 @@
 * attributeName (required)
     * attribute name used in the netCDF file
 * description (optional)
-    * Used for wizard display help tool tips
+    * Used for wizard display help tool tips, translates into (metadata) Group name within the netCDF-4 file.
 * metadataType (optional)
     * Data type (float, int, string, etc.) of the metadata value.
 * metadataGroup (optional)
