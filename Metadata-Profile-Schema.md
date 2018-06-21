@@ -7,12 +7,12 @@ In Rosetta, the interpretation of these profiles is limited to file level metada
 | Metadata Item Attribute  | Required by front-end | Default value         | Description |
 | ------------------------ | --------------------- |---------------------- |------------ |
 | `metadataProfileName`    | Required              | n/a                   | Human friendly name of the metadata profile |
-| `metadataProfileVersion  | Required              | n/a                   | Version of the metadata profile being documented |
+| `metadataProfileVersion` | Required              | n/a                   | Version of the metadata profile being documented |
 | `attributeName`          | Required              | n/a                   | Name of the metadata attribute |
-| `displayName`            | Optional              | `attributeName` value | Human friendly name use in the front end |
+| `displayName`            | Optional              | `attributeName` value **\*** | Human friendly name use in the front end |
 | `description`            | Optional              | empty string          | Used for wizard display help tool tips | 
 | `metadataGroup`          | Optional              | root                  | translates into the (metadata) Group name within the produced netCDF-4 file |
-| `metadataType`           | Optional              | str                   | Data type of the metadata attribute value. **\*** |
+| `metadataType`           | Optional              | str                   | Data type of the metadata attribute value. **\*\*** |
 | `requirementLevel`       | Optional              | additional | Requirement level of the metadata item (required, recommended, additional) |
 
 In all cases, the value associated with each metadata item attribute in the table above is interpreted to be of type `string`.
@@ -23,7 +23,9 @@ In all cases, the value associated with each metadata item attribute in the tabl
 * ACDD
 * NCEI
 
-**\*** `metadataType` must be one of the following:
+**\*** if the default value is used (`attributeName`), underscores will be replaced with white-space when displayed in the front-end wizard interface.
+
+**\*\*** `metadataType` must be one of the following:
 
 * `BOOLEAN` 
 * `BYTE`
