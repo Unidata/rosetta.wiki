@@ -13,7 +13,7 @@ In Rosetta, the interpretation of these profiles is limited to file level metada
 | `description`            | Optional              | empty string          | Used for wizard display help tool tips | 
 | `metadataGroup`          | Optional              | root                  | translates into the (metadata) Group name within the produced netCDF-4 file |
 | `metadataType`           | Optional              | str                   | Data type of the metadata attribute value. **\*\*** |
-| `requirementLevel`       | Optional              | additional | Requirement level of the metadata item (required, recommended, additional) |
+| `complianceLevel`        | Optional              | additional | Compliance level of the metadata item (required, recommended, additional) |
 
 In all cases, the value associated with each metadata item attribute in the table above is interpreted to be of type `string`.
 
