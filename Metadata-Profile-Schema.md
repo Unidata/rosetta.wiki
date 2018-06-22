@@ -52,4 +52,7 @@ Note that Rosetta only uses Global, CoordinateVariable, and DataVariable at this
 * `UINT` 
 * `ULONG` 
 * `USHORT`
+* `SAME`
+
+Note that `SAME`, or any string value starting with the word `SAME`, indicates that `metadataValueType` will have the same data type as the variable for which it is associated with. `SAME` cannot be used with `metadataType=Global`.
 
