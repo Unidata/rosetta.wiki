@@ -8,6 +8,9 @@ Welcome to the rosetta wiki!
 * [Metadata profile schema](https://github.com/Unidata/rosetta/wiki/Metadata-Profile-Schema)
 * [Base set variable metadata](https://github.com/Unidata/rosetta/wiki/Base-Set-Variable-Metadata)
 
+### Application Initialization
+* [On startup](https://github.com/Unidata/rosetta/wiki/Application-Initialization-&-Properties)
+
 ### Batch Processing
 * [Scenarios](https://github.com/Unidata/rosetta/wiki/Rosetta-Batch-Processing-Scenarios)
 
