@@ -13,8 +13,8 @@ In Rosetta, the interpretation of these profiles is limited to file level metada
 | `description`            | Optional              | empty string          | Used for wizard display help tool tips | 
 | `metadataGroup`          | Optional              | `root`                | translates into the (metadata) Group name within the produced netCDF-4 file |
 | `metadataType`           | Optional              | `Global`              | Type of metadata. **\*\*** |
-| `metadataTypeStructure`  | Optional              | `Global Atteibute`    | Structure with which the metadata attribute is associated with |
-| `metadataValueType`      | Optional              | `STRING`              | Data type of the metadata attribute value. **\*\*\*** |
+| `metadataTypeStructure`  | Optional              | `Global Attribute`    | Structure with which the metadata attribute is associated with **\*\*\*** |
+| `metadataValueType`      | Optional              | `STRING`              | Data type of the metadata attribute value. **\*\*\*\*** |
 | `complianceLevel`        | Optional              | `additional` | Compliance level of the metadata item (`required`, `recommended`, `additional`) |
 
 In all cases, the value associated with each metadata item attribute in the table above is interpreted to be of type `string`.
@@ -38,7 +38,20 @@ In all cases, the value associated with each metadata item attribute in the tabl
 
 Note that Rosetta only uses Global, CoordinateVariable, and DataVariable at this time.
 
-**\*\*\*** if defined, `metadataValueType` must be one of the following (default: `STRING`):
+**\*\*\*** `metadataTypeStructure` examples (default: `Global Attribute`):
+
+* `Array Dimension`
+* `Global Metadata Attributes`
+* `Latitude`
+* `Longitude`
+* `Depth`
+* `Time`
+* `CoordinateReferenceSystem`
+* `CoordinateBounds`
+* `Measurement Variables`
+
+
+**\*\*\*\*** if defined, `metadataValueType` must be one of the following (default: `STRING`):
 
 * `BOOLEAN` 
 * `BYTE`
