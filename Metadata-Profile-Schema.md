@@ -36,20 +36,23 @@ In all cases, the value associated with each metadata item attribute in the tabl
 * `CountVariable`
 * `IndexVariable`
 
-Note that Rosetta only uses Global, CoordinateVariable, and DataVariable at this time.
+Note that Rosetta only uses `Global`, `CoordinateVariable`, and `DataVariable` at this time.
 
 **\*\*\*** `metadataTypeStructure` examples (default: `Global Attribute`):
 
-* `Array Dimension`
-* `Global Metadata Attributes`
-* `Latitude`
-* `Longitude`
-* `Depth`
-* `Time`
-* `CoordinateReferenceSystem`
-* `CoordinateBounds`
-* `Measurement Variables`
+* `Global Attributes`
+* `lat`
+* `lon`
+* `depth`
+* `time`
+* `CRS`
+* `bounds`
+* `data`
+* `mask`
+* `count`
+* `index`
 
+Note that Rosetta only uses `Global Attributes`, `lat`, `lon`, `depth`, `time`, and `data` at this time.
 
 **\*\*\*\*** if defined, `metadataValueType` must be one of the following (default: `STRING`):
 
