@@ -13,7 +13,7 @@ The zip file used in the HTTP POST must contain the following:
 * One or more data files to convert
 * A Rosetta Template file
 
-The Rosetta template file, at a minimum, must include the following:
+The Rosetta template file is a JSON file and, at a minimum, must include the following:
 
 ~~~json
 {
