@@ -11,6 +11,7 @@ In Rosetta, the interpretation of these profiles is limited to file level metada
 | `attributeName`          | Required              | n/a                   | Name of the metadata attribute |
 | `displayName`            | Optional              | `attributeName` value **\*** | Human friendly name use in the front end |
 | `description`            | Optional              | empty string          | Used for wizard display help tool tips | 
+| `examples`               | Optional              | empty string          | Used for wizard display example tool tips | 
 | `metadataGroup`          | Optional              | `root`                | translates into the (metadata) Group name within the produced netCDF-4 file |
 | `metadataType`           | Optional              | `Global`              | Type of metadata. **\*\*** |
 | `metadataTypeStructure`  | Optional              | `Global Attribute`    | Structure with which the metadata attribute is associated **\*\*\*** |
