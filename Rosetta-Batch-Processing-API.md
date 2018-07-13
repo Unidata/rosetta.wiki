@@ -50,3 +50,5 @@ author: John Doe
 
 In this scenario, the netCDF produced by the conversion will have both `title` and `author` added as global attributes.
 If there is a Rosetta template included in the zip file, and both `title` and `author` are defined within the template, the values for `title` and `author` from the `.metadata` file will be used instead of the values contained within the template.
+
+Note: Currently, the Spring controller for doing batch processing isn't included in the re-write. The most recent version can be found [here](https://github.com/Unidata/rosetta/blob/c6fda6e7f68876e580982025b88ddb2b40247fb7/src/main/java/edu/ucar/unidata/rosetta/controller/AutoConvertController.java)
