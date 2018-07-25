@@ -17,7 +17,7 @@ The Rosetta template file is a JSON file and, at a minimum, must include the fol
 
 ~~~json
 {
-    "convertFrom": <FORMAT>
+    "format": <FORMAT>
 }
 ~~~
 
@@ -27,7 +27,7 @@ The Rosetta template file is a JSON file and, at a minimum, must include the fol
 * "esc"
 * "custom"
 
-The Rosetta template may contain other properties, but `convertFrom` is absolutely required.
+The Rosetta template may contain other properties, but `format` is absolutely required.
 It is highly recommended to use the template produced by the Rosetta wizard when dealing with a "custom" conversion.
 
 Optional
