@@ -5,6 +5,7 @@ Example Rosetta Template JSON for custom file type:
 	cfType: String,
 	platform: String,
 	community: String,
+	format: String,
 	// List<Integers>
 	headerLineNumbers: [
 		0,
