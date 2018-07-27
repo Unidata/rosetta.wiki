@@ -1,15 +1,24 @@
 #### Make your own package for:
  * controller
+ * domain
  * service
 
-#### Useful methods
+#### Useful methods/classes:
 
-Creating unique ID: 
-* DataManagerImpl: createUniqueDataId(HttpServletRequest request)
+DataManagerImpl
+* createUniqueDataId(HttpServletRequest request)
+* getDownloadDir() 
+* getUploadDir()
 
-Get Download & Upload Dirs:
-* DataManagerImpl:  getDownloadDir() 
-* DataManagerImpl:  getUploadDir()
+FileManagerImpl
+* all of the methods?
+* NOTE THESE METHODS NEED TO BE REFACTORED:
+ * writeDataObject
+ * readDataObject
+
+
+
+
 
 
 
