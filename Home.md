@@ -7,6 +7,7 @@ Welcome to the rosetta wiki!
 ### Metadata
 * [Metadata profile schema](https://github.com/Unidata/rosetta/wiki/Metadata-Profile-Schema)
 * [Base set variable metadata](https://github.com/Unidata/rosetta/wiki/Base-Set-Variable-Metadata)
+* [Using metadata profiles in the wizard](Using-Metadata-Profiles-in-Rosetta)
 
 ### Application Initialization
 * [On startup](https://github.com/Unidata/rosetta/wiki/Application-Initialization-&-Properties)
