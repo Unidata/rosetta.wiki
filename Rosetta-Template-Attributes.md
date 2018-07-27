@@ -38,7 +38,7 @@ Information contained in the Rosetta template.
   <td> custom, geoCSV, eTuff, eolSC, etc. </td>
  </tr>
  <tr>
-  <td> <i>variable information</i> </td>
+  <td> variableInfoList </td>
   <td>  List&lt;VariableInfo&gt; </td>
   <td> 
      See <a href="https://github.com/Unidata/rosetta/wiki/Rosetta-Template-Attributes#variableinfo-object-information">VariableInfo</a> object information below.
@@ -60,7 +60,7 @@ Information contained in the Rosetta template.
  <tr>
   <td> creationDate </td>
   <td> String </td>
-  <td></td>
+  <td> ISO 8601 Notation (e.g. yyyy-mm-ddThh:mm:ss.ffffff) </td>
  </tr>
  <tr>
   <td> serverId </td>
