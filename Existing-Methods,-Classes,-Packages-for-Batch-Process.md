@@ -1,10 +1,6 @@
 #### Make your own package for:
  * controller
- * domain 
  * service
-
-
-
 
 #### Useful methods
 
