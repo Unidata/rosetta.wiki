@@ -36,11 +36,16 @@ Some metadata attributes can be auto-computed from the data, or are part of the 
 It's also the case the the wizard collects some of these based on the selection users make in other parts of the wizard.
 "Required" metadata items with the following attributes can be ignored from any Metadata Profile:
 
-| metadataType       | attributeName |
-| ------------------ | ------------- |
-| CoordinateVariable | axis          |
-| CoordinateVariable | _FillValue    |
-| DataVariable       | _FillValue    |
-| DataVariable       | coordinates   |
-| Global             | featureType   |
-| Global             | conventions   |
+| metadataType       | attributeName           |
+| ------------------ | ----------------------- |
+| CoordinateVariable | axis                    |
+| CoordinateVariable | coverage_content_type   |
+| CoordinateVariable | _FillValue              |
+| CoordinateVariable | valid_min, valid_max*   |
+| DataVariable       | _FillValue              |
+| DataVariable       | coordinates             |
+| DataVariable       | coverage_content_type   |
+| Global             | featureType             |
+| Global             | conventions             |
+
+* only for `CoordinateVariable` "flavors" lat, lon, and time related. Still need to ask for this on depth.
