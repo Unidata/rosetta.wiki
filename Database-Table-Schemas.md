@@ -71,7 +71,7 @@ Contains platform data taken from resources/platforms.xml file data during appli
 |---------------|-------------|------------|-------------|
 | id      | INTEGER |   PRIMARY KEY | cannot be null |
 | name      | VARCHAR(255)     ||  cannot be null  |
-| imgPath | INTEGER     ||  cannot be null  |
+| imgPath | VARCHAR(255)    ||  cannot be null  |
 | cfType   | INTEGER | FOREIGN KEY| cannot be null|
 | community   | INTEGER | FOREIGN KEY| cannot be null|
 
