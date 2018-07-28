@@ -36,27 +36,27 @@ Some metadata attributes can be auto-computed from the data, or are part of the 
 It's also the case the the wizard collects some of these based on the selection users make in other parts of the wizard.
 "Required" metadata items with the following attributes can be ignored from any Metadata Profile:
 
-| metadataType       | attributeName           |
-| ------------------ | ----------------------- |
-| CoordinateVariable | axis                    |
-| CoordinateVariable | coverage_content_type   |
-| CoordinateVariable | _FillValue              |
-| CoordinateVariable | valid_min, valid_max*   |
-| DataVariable       | _FillValue              |
-| DataVariable       | coordinates             |
-| DataVariable       | coverage_content_type   |
-| Global             | featureType             |
-| Global             | conventions             |
-| MetadataGroup**    | geospatial_lat_start    |
-| MetadataGroup**    | geospatial_lon_start    |
-| MetadataGroup**    | time_coverage_start     |
-| MetadataGroup***   | geospatial_lat_end      |
-| MetadataGroup***   | geospatial_lon_end      |
-| MetadataGroup***   | time_coverage_end       |
+| metadataType        | attributeName           |
+| ------------------- | ----------------------- |
+| CoordinateVariable  | axis                    |
+| CoordinateVariable  | coverage_content_type   |
+| CoordinateVariable  | _FillValue              |
+| CoordinateVariable  | valid_min, valid_max*   |
+| DataVariable        | _FillValue              |
+| DataVariable        | coordinates             |
+| DataVariable        | coverage_content_type   |
+| Global              | featureType             |
+| Global              | conventions             |
+| MetadataGroup\*\*   | geospatial_lat_start    |
+| MetadataGroup\*\*   | geospatial_lon_start    |
+| MetadataGroup\*\*   | time_coverage_start     |
+| MetadataGroup\*\*\* | geospatial_lat_end      |
+| MetadataGroup\*\*\* | geospatial_lon_end      |
+| MetadataGroup\*\*\* | time_coverage_end       |
 
-* only for `CoordinateVariable` "flavors" lat, lon, and time related. Still need to ask for this on depth.
-** eTuff profile, `metadataGroup` `deployment`
-*** eTuff profile, `metadataGroup` `end_of_mission`
+\* only for `CoordinateVariable` "flavors" lat, lon, and time related. Still need to ask for this on depth.<BR>
+\*\* eTuff profile, `metadataGroup` `deployment`<BR>
+\*\*\* eTuff profile, `metadataGroup` `end_of_mission`<BR>
 
 ## alt-text for \<img src="resources/img/help.png"\>
 
