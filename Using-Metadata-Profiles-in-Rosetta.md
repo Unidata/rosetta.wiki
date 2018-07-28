@@ -47,5 +47,13 @@ It's also the case the the wizard collects some of these based on the selection 
 | DataVariable       | coverage_content_type   |
 | Global             | featureType             |
 | Global             | conventions             |
+| MetadataGroup**    | geospatial_lat_start    |
+| MetadataGroup**    | geospatial_lon_start    |
+| MetadataGroup**    | time_coverage_start     |
+| MetadataGroup***   | geospatial_lat_end      |
+| MetadataGroup***   | geospatial_lon_end      |
+| MetadataGroup***   | time_coverage_end       |
 
 * only for `CoordinateVariable` "flavors" lat, lon, and time related. Still need to ask for this on depth.
+** eTuff profile, `metadataGroup` `deployment`
+*** eTuff profile, `metadataGroup` `end_of_mission`
