@@ -57,3 +57,9 @@ It's also the case the the wizard collects some of these based on the selection 
 * only for `CoordinateVariable` "flavors" lat, lon, and time related. Still need to ask for this on depth.
 ** eTuff profile, `metadataGroup` `deployment`
 *** eTuff profile, `metadataGroup` `end_of_mission`
+
+## alt-text for \<img src="resources/img/help.png"\>
+
+We have little question mark icons throughout the wizard interface, which have an alt-text that is used to describe what the user should do or what we are asking for (description of the question being asked, the metadata element description, etc.). Each Metadata Profile Item may have `description` and/or `exampleValues` attributes that can be used to create the alt-text string. If only one of those attributes exists, use it; if both attributes exists, concatenate them following the form:
+
+`description`. examples: `exampleValues`.
