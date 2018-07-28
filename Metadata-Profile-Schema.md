@@ -24,7 +24,7 @@ In all cases, the value associated with each metadata item attribute in the tabl
 * ACDD
 * CF
 * NCEI
-* OIIP
+* eTUFF
 
 **\*** if the default value is used (`attributeName`), underscores will be replaced with white-space when displayed in the front-end wizard interface.
 
