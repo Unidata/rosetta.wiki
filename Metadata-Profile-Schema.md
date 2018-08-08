@@ -20,6 +20,8 @@ In Rosetta, the interpretation of these profiles is limited to file level metada
 
 In all cases, the value associated with each metadata item attribute in the table above is interpreted to be of type `string`.
 
+The name of each `Metadata Item Attribute` must be `camelCase` (as shown).
+
 ### Metadata profiles to be supported in Rosetta
 * ACDD
 * CF
@@ -72,4 +74,4 @@ Note that Rosetta only uses `Global Attributes`, `lat`, `lon`, `depth`, `time`, 
 * `USHORT`
 * `SAME`
 
-Note that `SAME`, or any string value starting with the word `SAME`, indicates that `metadataValueType` will have the same data type as the variable for which it is associated with. `SAME` cannot be used with `metadataType=Global`.
+These values are used by Rosetta during the conversion process, and are treated as case-insensitive. Note that `SAME`, or any string value starting with the word `SAME`, indicates that `metadataValueType` will have the same data type as the variable for which it is associated with. `SAME` cannot be used with `metadataType=Global`.
