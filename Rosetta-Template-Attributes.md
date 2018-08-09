@@ -105,7 +105,7 @@ public class VariableInfo {
  <tr>
   <td> name </td>
   <td> String </td>
-  <td> The assigned name of the metadata. </td>
+  <td> The assigned name of the metadata (DEFAULT: `DO_NOT_USE`). </td>
  </tr>
  <tr>
   <td> rosettaControlMetadata </td>
@@ -129,3 +129,5 @@ public class VariableInfo {
 </table>
        
 <a name="var">*</a> Variable metadata: [base set](https://github.com/Unidata/rosetta/wiki/Base-Set-Variable-Metadata) + extra from [given metadata profile](https://github.com/Unidata/rosetta/wiki/Metadata-Profile) (currently CF and NCEI by default)
+
+If the user chooses to not use a column of data, `name` will be set to `DO NOT USE`, the `columnId` set appropriately, and `rosettaControlMetadata` and `variableMetadata` will not be set.
