@@ -58,7 +58,7 @@ Note that the Rosetta wizard only uses `Global`, `CoordinateVariable`, and `Data
 * `index`
 * `<metadataGroupName> Subgroup`
 
-Note that the Rosetta wizard only uses `Global Attributes`, `lat`, `lon`, `depth`, `time`, and `data` at this time. 
+Note that the Rosetta wizard only uses `lat`, `lon`, `depth`, `time`, and `data` at this time. 
 
 **\*\*\*\*** if defined, `metadataValueType` must be one of the following (default: `STRING`):
 
