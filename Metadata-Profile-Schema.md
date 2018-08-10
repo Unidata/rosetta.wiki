@@ -40,7 +40,7 @@ The name of each `Metadata Item Attribute` must be `camelCase` (as shown).
 * `IndexVariable`
 * `MetadataGroup`
 
-Note that the Rosetta wizard only uses `Global`, `MetadataGroup`, CoordinateVariable` and `DataVariable` at this time. 
+Note that the Rosetta wizard only uses `Global`, `MetadataGroup`, `CoordinateVariable` and `DataVariable` at this time. 
 `MetadataGroup` is treated as `Global` by the wizard.
 Differentiation between `CoordinateVariable` and `DataVaraible` is done in the variable level metadata collection interface of the wizard (Is this a coordinate variable? question), and will be one or the other.
 
