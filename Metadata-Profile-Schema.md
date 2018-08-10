@@ -38,6 +38,7 @@ The name of each `Metadata Item Attribute` must be `camelCase` (as shown).
 * `MaskVariable`
 * `CountVariable`
 * `IndexVariable`
+* `MetadataGroup`
 
 Note that Rosetta only uses `Global`, `CoordinateVariable`, and `DataVariable` at this time.
 
