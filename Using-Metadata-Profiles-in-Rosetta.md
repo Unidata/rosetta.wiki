@@ -18,7 +18,7 @@ The Metadata Item Attribute `metadataType` serves as the top level discriminator
     * Differentiation between `CoordinateVariable` and `DataVariable` is made on a per-variable basis in the metadata entry pop-up as part of the slickgrid view ("Is this a coordinate variable: yes/no").
     * A  `DataVariable` is for anything marked as a non-coordinate variable
     * A `CoordinateVariable` can be broken down into the kind of coordinate variable one is dealing with (i.e. `lat`, `lon`, `depth`, `time`). These "flavors" of `CoordinateVariable` are found in the `metadataTypeStructure` Metadata Item Attribute, and are set on a per-variable basis in the metadata entry pop-up as part of the slickgrid view ("What type of coordinate variable?").
-        * No special handeling needed - just handle all flavors of time as `CoordinateVariable`. 
+        * No special handling needed - just handle all flavors of time as `CoordinateVariable`. 
           ~~Special note: If "Full Date and Time String", "Date Only" or "Time Only" is selected in the wizard interface to describe the coordinate variable "flavor", the wizard should treat the varaible as a `DataVariable` rather than a `CoordinateVariable`.
         These types of "coordinate variables" are not actually stored in the converted file as "coordinate variables", but rather are used to construct a coordinate variable representing time; these will always need to be handled special.~~        
 * `MaskVariable` entries can be ignored by the wizard interface.
