@@ -46,10 +46,8 @@ Information contained in the Rosetta template.
  </tr>
  <tr>
   <td> globalMetadata<a href="#global">*</a> </td>
-  <td> List&lt;Attribute&gt; </td>
-  <td> The following data item will be contained in an <a href="https://github.com/Unidata/thredds/blob/636f4951047badcf8500b6a27cb45c4df36d405f/cdm/src/main/java/ucar/nc2/Attribute.java">Attribute</a> object: <p>
-
-* name: value, type (where type = String, int, float, etc.)
+  <td> List&lt;RosettaGlobalAttribute&gt; </td>
+  <td> 
   </td>
  </tr>
  <tr>
@@ -84,8 +82,8 @@ public class VariableInfo {
 
     private int columnId;
     private String name;
-    private List&lt;Attribute&gt; rosettaControlMetadata;
-    private List&lt;Attribute&gt; variableMetadata;
+    private List&lt;RosettaAttribute&gt; rosettaControlMetadata;
+    private List&lt;RosettaAttribute&gt; variableMetadata;
 
    ...
 }
@@ -109,21 +107,14 @@ public class VariableInfo {
  </tr>
  <tr>
   <td> rosettaControlMetadata </td>
-  <td> List&lt;Attribute&gt;  </td>
-  <td> The following data items will be contained in <a href="https://github.com/Unidata/thredds/blob/636f4951047badcf8500b6a27cb45c4df36d405f/cdm/src/main/java/ucar/nc2/Attribute.java">Attribute</a> objects:
-
-* type: String (int, float, String)
-* coordinateVariable: boolean
-* coordinateVariableType: String (lat, lon, depth, height, time (full, rel, dateOnly, timeOnly)
-
-   </td>
+  <td> List&lt;RosettaAttribute&gt;  </td>
+  <td> 
+  </td>
  </tr>
  <tr>
   <td> variableMetadata<a href="#var">*</a> </td>
-  <td> List&lt;Attribute&gt;  </td> 
-  <td> The following data item will be contained in an <a href="https://github.com/Unidata/thredds/blob/636f4951047badcf8500b6a27cb45c4df36d405f/cdm/src/main/java/ucar/nc2/Attribute.java">Attribute</a> object: 
-
-* name: value, type (where type = String, int, float, etc.)
+  <td> List&lt;RosettaAttribute&gt;  </td> 
+  <td> 
   </td>
  </tr>
 </table>
