@@ -3,7 +3,7 @@ Example Rosetta Template JSON for custom file type:
 ```
 {
     "delimiter": " ",
-    "cfType": "trajectoryProfile",
+    "cfType": "trajectory",
     "community": "Physical Ocean Sciences",
     "creationDate": "20180809T163000MDT",
     "platform": "Waveglider",
