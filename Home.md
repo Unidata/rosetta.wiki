@@ -19,5 +19,8 @@ Welcome to the rosetta wiki!
 ### Database Schema
 * [Tables](Database-Table-Schemas)
 
+### Metadata Collection Interface
+* [Coordinate Variables](Coordinate-Variable-Metadata)
+
 ### Meeting Notes
 * [June 19, 2018](https://github.com/Unidata/rosetta/wiki/June-19,-2018-Meeting)
