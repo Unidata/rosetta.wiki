@@ -7,14 +7,14 @@ We need to make a few adjustments, as outlined below.
 
 ## Coordinate Variable Types
 
-| value          |               description                            |
+| value          | description                                          |
 | -------------- | ---------------------------------------------------- |
 | `timeOnly`     | Time only (hour, minute, second, and/or millisecond) |
 | `dateOnly`     | Date only (year, month, and/or day)                  |
 | `fullDateTime` | Full date and time string                            |
 | `relativeTime` | Relative time (e.g. hours since 1970-01-01)          |
-| `latitude`     | |
-| `longitude`    | |
+| `latitude`     | Latitude                                             |
+| `longitude`    | Longitude                                            |
 | `vertical`     | Vertical coordinate (e.g. height, depth, pressure)   |
 
 Notes:
@@ -27,6 +27,8 @@ The prompt could look something like:
 
 
 ## `metadataTypeStructure` (from the MPS xml files) mapping:
+
+This is how the value of the html selector (answer to "What type of coordinate variable?") relates to the `metadataTypeStructure` value found in the MPS xml files:
 
 | html selector value | `metadataTypeStructure` |
 | ------------------- | ----------------------- |
