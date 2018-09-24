@@ -8,15 +8,15 @@ In Rosetta, the interpretation of these profiles is limited to file level metada
 | ------------------------ | --------------------- |---------------------- |------------ |
 | `metadataProfileName`    | Required              | n/a                   | Human friendly name of the metadata profile |
 | `metadataProfileVersion` | Required              | n/a                   | Version of the metadata profile being documented |
-| `attributeName`          | Required              | n/a                   | Name of the metadata attribute |
-| `displayName`            | Optional              | `attributeName` value **\*** | Human friendly name use in the front end |
-| `description`            | Optional              | empty string          | Used for wizard display help tool tips | 
-| `exampleValues`          | Optional              | empty string          | Used for wizard display example tool tips | 
-| `metadataGroup`          | Optional              | `root`                | translates into the (metadata) Group name within the produced netCDF-4 file |
-| `metadataType`           | Optional              | `Global`              | Type of metadata. **\*\*** |
-| `metadataTypeStructure`  | Optional              | `Global Attribute`    | Structure with which the metadata attribute is associated **\*\*\*** |
-| `metadataValueType`      | Optional              | `STRING`              | Data type of the metadata attribute value. **\*\*\*\*** |
-| `complianceLevel`        | Optional              | `additional` | Compliance level of the metadata item (`required`, `recommended`, `additional`) |
+| `attributeName`             | Required              | n/a                   | Name of the metadata attribute |
+| `displayName`               | Optional              | `attributeName` value **\*** | Human friendly name use in the front end |
+| `description`               | Optional              | empty string          | Used for wizard display help tool tips | 
+| `exampleValues`             | Optional              | empty string          | Used for wizard display example tool tips | 
+| `metadataGroup`             | Optional              | `root`                | translates into the (metadata) Group name within the produced netCDF-4 file |
+| `metadataType`              | Optional              | `Global`              | Type of metadata. **\*\*** |
+| `metadataTypeStructureName` | Optional              | `Global Attribute`    | Structure with which the metadata attribute is associated **\*\*\*** |
+| `metadataValueType`         | Optional              | `STRING`              | Data type of the metadata attribute value. **\*\*\*\*** |
+| `complianceLevel`           | Optional              | `additional` | Compliance level of the metadata item (`required`, `recommended`, `additional`) |
 
 In all cases, the value associated with each metadata item attribute in the table above is interpreted to be of type `string`.
 
@@ -44,7 +44,7 @@ Note that the Rosetta wizard only uses `Global`, `MetadataGroup`, `CoordinateVar
 `MetadataGroup` is treated as `Global` by the wizard.
 Differentiation between `CoordinateVariable` and `DataVaraible` is done in the variable level metadata collection interface of the wizard (Is this a coordinate variable? question), and will be one or the other.
 
-**\*\*\*** `metadataTypeStructure` examples (default: `Global Attribute`):
+**\*\*\*** `metadataTypeStructureName` examples (default: `Global Attribute`):
 
 * `Global Attributes`
 * `lat`
