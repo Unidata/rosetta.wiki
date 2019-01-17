@@ -10,7 +10,7 @@ Information contained in the Rosetta template.
  <tr>
   <td> cfType </td>
   <td> String </td>
-  <td>  </td>
+  <td> timeseries, profile, trajectory </td>
  </tr>
  <tr>
   <td> platform </td>
