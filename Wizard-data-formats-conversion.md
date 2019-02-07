@@ -211,6 +211,8 @@
    <td> 
     <ul>
      <li>*.csv</li>
+     <li>*.xls</li>
+     <li>*.xlsx</li>
      <li>rosetta.template</li>
     </ul>
    </td>
@@ -226,6 +228,8 @@
     uploadedFiles
    </td>
   </tr>
+
+
 
  </tbody>
 </table>
