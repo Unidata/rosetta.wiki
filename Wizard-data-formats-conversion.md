@@ -2,7 +2,10 @@
  <thead>
   <tr>
    <th> 
-    Step
+    Wizard Step
+   </th>
+   <th> 
+    Source
    </th>
    <th> 
     Variable Name
@@ -18,10 +21,13 @@
  <tbody>
 
   <tr>
-   <td style="vertical-align: text-top;"> 
+   <td> 
     cfType
    </td>
-   <td style="vertical-align: text-top;"> 
+   <td> 
+    User Input
+   </td>
+   <td> 
     cfType
    </td>
    <td> 
@@ -36,14 +42,17 @@
      <li>eTag</li>
     </ul>
    </td>
-   <td style="vertical-align: text-top;"> 
+   <td"> 
     Values taken from platforms.xml resource file.  Whitespace replaced '_'
    </td>
   </tr>
   <tr>
    <td> 
     cfType
-   </td>   
+   </td>  
+   <td> 
+    User Input
+   </td> 
    <td> 
     cfType
    </td>
