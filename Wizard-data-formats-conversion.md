@@ -1,9 +1,3 @@
-<style type="text/css">
- td {
-  text-align: left;
- }
-</style>
-
 <table>
  <thead>
   <tr>
@@ -30,7 +24,7 @@
    <td> 
     cfType
    </td>
-   <td> 
+   <td style="text-align: left;"> 
     <ul>
      <li>Trajectory</li>
      <li>Radiosonde</li>
