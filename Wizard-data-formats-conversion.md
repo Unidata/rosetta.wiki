@@ -16,21 +16,46 @@
   </tr>
  </thead>
  <tbody>
+
   <tr>
    <td> 
     cfType
    </td>
    <td> 
-    platform
+    cfType
    </td>
    <td> 
-    * Single_Station
-    * Radiosonde
-    * Wind_Profiler
-    * Aircraft
+    <ul>
+     <li>Trajectory</li>
+     <li>Radiosonde</li>
+     <li>Wind_Profiler</li>
+     <li>Aircraft</li>
+     <li>Moored_Buoy</li>
+     <li>CTD_Sonde</li>
+     <li>Glider</li>
+     <li>eTag</li>
+    </ul>
    </td>
    <td> 
-    Comments
+    Values taken from platforms.xml resource file.  Whitespace replaced '_'
+   </td>
+  </tr>
+  <tr>
+   <td> 
+    cfType
+   </td>   
+   <td> 
+    cfType
+   </td>
+   <td> 
+    <ul>
+     <li>Trajectory</li>
+     <li>Profile</li>
+     <li>Time_Series</li>
+    </ul>
+   </td>
+   <td>
+    Values taken from cfTypes.xml resource file.  Whitespace replaced '_'
    </td>
   </tr>
  </tbody>
