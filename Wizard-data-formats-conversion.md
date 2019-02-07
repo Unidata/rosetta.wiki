@@ -40,7 +40,7 @@
     </ul>
    </td>
    <td> 
-    User Input 
+    User input 
    </td>
    <td> 
     Values taken from platforms.xml resource file.  Whitespace replaced '_'
@@ -61,7 +61,7 @@
     </ul>
    </td>
    <td> 
-    User Input (derived if platform is the input)
+    User input <br> -OR- <br>derived if platform is the input
    </td>
    <td>
     Values taken from cfTypes.xml resource file.  Whitespace replaced '_'
@@ -82,10 +82,32 @@
     </ul>
    </td>
    <td> 
-    Derived from platform
+    Derived from submitted platform variable value
    </td>
    <td>
     Values taken from platforms.xml resource file.  
+   </td>
+  </tr>
+  <tr>
+   <td> 
+    cfType
+   </td>  
+   <td> 
+    metadataProfile
+   </td>
+   <td> 
+    <ul>
+     <li>CF</li>
+     <li>ACDD</li>
+     <li>eTuff</li>
+     <li>NCEI</li>
+    </ul>
+   </td>
+   <td> 
+    User input<br> -OR- <br>derived from community attribute value if platform is the input
+   </td>
+   <td>
+    Values taken from metadataProfiles.xml resource file.  
    </td>
   </tr>
  </tbody>
