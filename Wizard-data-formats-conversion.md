@@ -18,13 +18,13 @@
  <tbody>
 
   <tr>
-   <td> 
-    cfType
-   </td>
-   <td> 
+   <td style="vertical-align: text-top;"> 
     cfType
    </td>
    <td style="vertical-align: text-top;"> 
+    cfType
+   </td>
+   <td> 
     <ul>
      <li>Trajectory</li>
      <li>Radiosonde</li>
@@ -36,7 +36,7 @@
      <li>eTag</li>
     </ul>
    </td>
-   <td> 
+   <td style="vertical-align: text-top;"> 
     Values taken from platforms.xml resource file.  Whitespace replaced '_'
    </td>
   </tr>
