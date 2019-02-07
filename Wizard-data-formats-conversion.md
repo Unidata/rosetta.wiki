@@ -43,7 +43,7 @@
     User input 
    </td>
    <td> 
-    Values taken from platforms.xml resource file.  Whitespace replaced '_'
+    Values taken from platforms.xml resource file.  Whitespace replaced with '_'
    </td>
   </tr>
   <tr>
@@ -64,7 +64,7 @@
     User input <br> -OR- <br>derived if platform is the input
    </td>
    <td>
-    Values taken from cfTypes.xml resource file.  Whitespace replaced '_'
+    Values taken from cfTypes.xml resource file.  Whitespace replaced with '_'
    </td>
   </tr>
   <tr>
