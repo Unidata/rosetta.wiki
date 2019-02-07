@@ -1,3 +1,9 @@
+<style type="text/css">
+ td {
+  text-align: left;
+ }
+</style>
+
 <table>
  <thead>
   <tr>
