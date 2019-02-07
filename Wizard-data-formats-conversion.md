@@ -24,7 +24,7 @@
    <td> 
     cfType
    </td>
-   <td style="text-align: left;"> 
+   <td style="vertical-align: text-top;"> 
     <ul>
      <li>Trajectory</li>
      <li>Radiosonde</li>
