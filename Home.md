@@ -24,3 +24,4 @@ Welcome to the rosetta wiki!
 
 ### Meeting Notes
 * [June 19, 2018](https://github.com/Unidata/rosetta/wiki/June-19,-2018-Meeting)
+* [January 17, 2019](https://github.com/Unidata/rosetta/wiki/Jan-17,-2019)
